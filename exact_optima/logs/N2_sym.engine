@@ -1,0 +1,2 @@
+N=2 D=423853799/1000000000 strict=1 sym=1 nodes=9 prunes=3 skips=0 covered=4/4 retries=0 pivots=17 cpu=0.0001
+elapsed 0.075

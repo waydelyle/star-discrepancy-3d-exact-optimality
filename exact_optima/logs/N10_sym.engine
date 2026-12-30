@@ -1,0 +1,2 @@
+N=10 D=4/25 strict=0 sym=1 nodes=642692 prunes=442422 skips=1853 covered=13168189440000/13168189440000 retries=0 pivots=2332517 cpu=1.3283
+elapsed 3.446

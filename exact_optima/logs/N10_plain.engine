@@ -1,0 +1,6 @@
+1000000 nodes time=1.939 coverage=0.10703785
+2000000 nodes time=3.940 coverage=0.20083648
+3000000 nodes time=6.033 coverage=0.30387963
+4000000 nodes time=8.332 coverage=0.66970525
+N=10 D=4/25 strict=0 sym=0 nodes=4167156 prunes=2893233 skips=0 covered=13168189440000/13168189440000 retries=0 pivots=15320024 cpu=8.7125
+elapsed 19.678

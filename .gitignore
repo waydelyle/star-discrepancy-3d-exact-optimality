@@ -1,0 +1,23 @@
+# Compiled binaries and build artifacts
+exact_optima/bnb_3d
+exact_optima/primal
+exact_optima/stream
+exact_optima/verify_cert
+exact_optima/search
+exact_optima/polish13
+exact_optima/inspect13
+upper_bounds/src/ordls
+upper_bounds/src/anneal
+*.dSYM/
+*.o
+
+# Python bytecode and caches
+__pycache__/
+*.pyc
+*.pyo
+
+# OS and temporary files
+.DS_Store
+*.tmp
+upper_bounds/runs/job.init
+upper_bounds/runs/job.out

@@ -1,0 +1,8 @@
+control missing_parents detected
+control self_references detected
+control generation_mismatches detected
+control score_mismatches detected
+control snapshot_mismatches detected
+control duplicate_ids detected
+control operator_errors detected
+control point_hash_mismatches detected

@@ -1,0 +1,33 @@
+{
+  "N": 8,
+  "d": 3,
+  "denominator": 4122103050000,
+  "grid_corners": 1000,
+  "exact_D": "3/16",
+  "decimal_D": "0.187500000000000",
+  "open_max": {
+    "corner": [
+      "54687500/82442061",
+      "3893/5000",
+      "21177/25000"
+    ],
+    "population_open": 2,
+    "gap": "3/16"
+  },
+  "closed_max": {
+    "corner": [
+      "54687500/82442061",
+      "3893/5000",
+      "21177/25000"
+    ],
+    "population_closed": 5,
+    "gap": "3/16"
+  },
+  "multiplicities": [
+    5,
+    5
+  ],
+  "cap": "3/16",
+  "strict": false,
+  "accepted": true
+}

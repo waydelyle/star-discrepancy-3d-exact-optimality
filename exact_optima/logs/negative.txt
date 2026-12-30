@@ -1,0 +1,33 @@
+accepted positive reference
+rejected magic
+rejected version
+rejected N
+rejected numerator
+rejected denominator
+rejected strict
+rejected symmetry permission
+rejected empty stream
+rejected empty list
+rejected invalid tag
+rejected rank zero
+rejected rank too high
+rejected zero weight
+rejected sense out of range
+rejected unrevealed label
+rejected negative prefix
+rejected false one-term claim
+rejected canonical root cut
+rejected partial layer cut
+rejected incomplete coverage
+rejected suffix
+rejected wrong external target
+rejected false retargeted theorem
+rejected weak equality used as strict
+rejected pruned tree as plain
+rejected junk after gzip member
+rejected truncated gzip
+rejected empty file
+rejected terminal branch
+rejected zero closed base
+accepted algebraic positive
+rejected wrong root

@@ -1,0 +1,23 @@
+{
+  "title": "Exact Unconditional 3D Star Discrepancy Optimal Point Sets (N = 9 to 13), Proof of the d = 3 CDKP Conjecture for All N >= 8, and Exact-Rational Upper Bounds (N = 16 to 100)",
+  "upload_type": "dataset",
+  "description": "Exact unconditional global minima of the three-dimensional L-infinity star discrepancy D*_N(3) for N = 1 through 13 (advancing five steps past the previously solved barrier N = 8 of Clement, Doerr, Klamroth, and Paquete, arXiv:2311.17463), replayable branch-and-bound Farkas lower-bound certificates and deterministic streaming generator/verifiers, a proof of the unconditional d = 3 case of the CDKP conjecture D*_N(3) >= 3/(2N) for all N >= 8 with sharp threshold N = 8 and explicit N = 7 counterexample, and verified exact-rational 3D point sets for 14 selected sizes N in {8..100} with exact fixed-order Farkas certificates and bundled exact algebraic interior optimizers.",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)",
+      "orcid": "0009-0002-3379-4540"
+    }
+  ],
+  "license": "MIT",
+  "version": "v1.0.0",
+  "keywords": [
+    "star discrepancy",
+    "quasi-Monte Carlo",
+    "CDKP conjecture",
+    "exact global optimization",
+    "branch-and-bound",
+    "Farkas certificates",
+    "computer-assisted proof"
+  ]
+}

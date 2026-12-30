@@ -1,0 +1,14 @@
+members 137
+duplicate_ids: 0
+missing_parents: 0
+self_references: 0
+generation_mismatches: 0
+snapshot_mismatches: 0
+order_violations: 0
+operator_errors: 0
+missing_seeds: 0
+point_hash_mismatches: 0
+score_mismatches: 0
+winner_errors: 0
+score agreement with frozen verifier: 100.0%
+PASS

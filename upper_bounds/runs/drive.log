@@ -1,0 +1,73 @@
+     7s N= 13 algebraic        cpu=  4.9 from=0.1954423 -> 0.1304074295 best=0.1294807122 evt_0027 g1 
+    16s N= 16 elite T0=0.031   cpu=  5.9 from=0.1100226 -> 0.1100226492 best=0.1097369549 evt_0028 g1 
+    16s N= 16 random           cpu= 11.9 from=0.2652893 -> 0.1097369549 best=0.1097369549 evt_0030 g1 
+    35s N= 20 algebraic        cpu= 13.9 from=0.1423883 -> 0.0934386168 best=0.0918680322 evt_0032 g1 
+    72s N= 25 algebraic        cpu= 25.8 from=0.1298046 -> 0.0780228621 best=0.0765957447 evt_0034 g1 
+   114s N= 32 elite T0=0.044   cpu= 24.9 from=0.0628808 -> 0.0628807814 best=0.0628262836 evt_0035 g1 
+     6s N= 16 elite T0=0.099       cpu=  5.9 from=0.1100226 -> 0.1100226492 best=0.1097369549 evt_0037 g2 
+    34s N= 20 algebraic            cpu= 27.8 from=0.1371485 -> 0.0929255805 best=0.0918680322 evt_0039 g1 
+    37s N= 25 algebraic+soft       cpu=  2.4 from=0.0798730 -> 0.0784388700 best=0.0765957447 evt_0042 g2 
+   151s N= 32 elite T0=0.032       cpu= 99.6 from=0.0628808 -> 0.0628807814 best=0.0628262836 evt_0043 g2 
+     4s N= 16 descent              cpu=  3.6 from=0.1097370 -> 0.1097369549 best=0.1097369549 evt_0044 g2 
+    12s N= 20 descent              cpu=  8.3 from=0.0918680 -> 0.0918680322 best=0.0918680322 evt_0045 g1 
+    28s N= 25 descent              cpu= 15.5 from=0.0765957 -> 0.0765957447 best=0.0765957447 evt_0046 g1 
+    44s N= 32 descent              cpu= 14.9 from=0.0628263 -> 0.0628262836 best=0.0628262836 evt_0047 g1 
+   161s N= 40 descent              cpu= 95.3 from=0.0529911 -> 0.0529799525 best=0.0529910729 evt_0048 g1 *** NEW BEST
+   249s N= 50 descent              cpu= 65.6 from=0.0444921 -> 0.0442663263 best=0.0444920754 evt_0049 g1 *** NEW BEST
+   557s N= 64 descent              cpu=190.9 from=0.0362507 -> 0.0362506735 best=0.0362506735 evt_0050 g1 
+  1032s N=100 descent              cpu=335.3 from=0.0253948 -> 0.0253947660 best=0.0253947660 evt_0051 g1 
+  1053s N= 20 elite+soft 0.03+min  cpu= 17.9 from=0.0927220 -> 0.0927220070 best=0.0918680322 evt_0054 g3 
+  1066s N= 16 random               cpu= 11.9 from=0.2060242 -> 0.1102941176 best=0.1097369549 evt_0056 g1 
+  1098s N= 32 random+soft+min      cpu= 30.3 from=0.0640152 -> 0.0640152369 best=0.0628262836 evt_0060 g3 
+  1104s N= 25 random+soft          cpu=  5.1 from=0.0801697 -> 0.0784582490 best=0.0765957447 evt_0063 g2 
+  1157s N= 25 random               cpu= 51.7 from=0.1844000 -> 0.0780106532 best=0.0765957447 evt_0065 g1 
+  1187s N= 20 algebraic            cpu= 27.8 from=0.1446053 -> 0.0927220070 best=0.0918680322 evt_0067 g1 
+  1395s N= 32 algebraic            cpu=199.1 from=0.1073025 -> 0.0636859805 best=0.0628262836 evt_0069 g1 
+  1398s N= 16 elite T0=0.057       cpu=  3.0 from=0.1097370 -> 0.1097369549 best=0.1097369549 evt_0070 g2 
+  1401s N= 16 elite T0=0.168       cpu=  3.0 from=0.1097370 -> 0.1097369549 best=0.1097369549 evt_0071 g2 
+  1458s N= 50 algebraic+soft+min   cpu= 52.2 from=0.0450200 -> 0.0450199986 best=0.0442663263 evt_0075 g3 
+  1481s N= 25 elite+soft 0.015+min cpu= 23.2 from=0.0772432 -> 0.0772142825 best=0.0765957447 evt_0078 g3 
+  1485s N= 16 elite T0=0.137       cpu=  3.0 from=0.1097370 -> 0.1097369549 best=0.1097369549 evt_0079 g2 
+  1500s N= 20 elite+soft 0.015+min cpu= 13.8 from=0.0926685 -> 0.0926685496 best=0.0918680322 evt_0082 g6 
+  1507s N= 16 elite T0=0.069       cpu=  5.9 from=0.1097370 -> 0.1097369549 best=0.1097369549 evt_0083 g3 
+  1570s N= 20 elite+soft 0.03+min  cpu= 17.9 from=0.0922050 -> 0.0922049934 best=0.0918680322 evt_0086 g9 
+  1621s N= 40 random+soft          cpu=  9.5 from=0.0551375 -> 0.0540736296 best=0.0529799525 evt_0089 g2 
+  1624s N= 25 random+soft          cpu=  2.4 from=0.0795976 -> 0.0782146087 best=0.0765957447 evt_0092 g2 
+     4s N= 16 descent              cpu=  3.6 from=0.1097370 -> 0.1097369549 best=0.1097369549 evt_0094 g4 
+    21s N= 20 descent              cpu= 16.7 from=0.0918680 -> 0.0918680322 best=0.0918680322 evt_0095 g1 
+    36s N= 25 descent              cpu= 15.5 from=0.0765957 -> 0.0765957447 best=0.0765957447 evt_0096 g1 
+    51s N= 32 descent              cpu= 15.0 from=0.0628263 -> 0.0628262836 best=0.0628262836 evt_0097 g2 
+   100s N= 40 descent              cpu= 47.9 from=0.0529800 -> 0.0529799525 best=0.0529799525 evt_0098 g2 
+   166s N= 50 descent              cpu= 65.8 from=0.0442663 -> 0.0442639538 best=0.0442663263 evt_0099 g2 *** NEW BEST
+   265s N= 64 descent              cpu= 95.9 from=0.0362507 -> 0.0360811013 best=0.0362506735 evt_0100 g1 *** NEW BEST
+   602s N=100 descent              cpu=335.7 from=0.0253948 -> 0.0253828722 best=0.0253947660 evt_0101 g1 *** NEW BEST
+   607s N= 32 random+soft          cpu=  4.7 from=0.0654604 -> 0.0646484248 best=0.0628262836 evt_0104 g2 
+   659s N= 25 random               cpu= 51.6 from=0.2027280 -> 0.0773657494 best=0.0765957447 evt_0106 g1 
+   662s N= 16 elite+soft 0.05      cpu=  3.3 from=0.1154012 -> 0.1125000000 best=0.1097369549 evt_0108 g4 
+   776s N= 32 random               cpu= 99.4 from=0.1251793 -> 0.0641834381 best=0.0628262836 evt_0110 g1 
+   784s N= 20 elite+soft 0.015     cpu=  6.5 from=0.0974162 -> 0.0943725910 best=0.0918680322 evt_0112 g3 
+   799s N= 16 algebraic            cpu= 11.9 from=0.1642789 -> 0.1100226492 best=0.1097369549 evt_0114 g1 
+   830s N= 20 algebraic            cpu= 27.8 from=0.1376805 -> 0.0928846990 best=0.0918680322 evt_0116 g1 
+   878s N= 40 elite T0=0.0         cpu= 39.8 from=0.0529800 -> 0.0529799525 best=0.0529799525 evt_0117 g2 
+   935s N= 50 elite T0=0.003       cpu= 54.8 from=0.0442663 -> 0.0441668105 best=0.0442639538 evt_0118 g2 *** NEW BEST
+   942s N= 25 elite+soft 0.03      cpu=  5.6 from=0.0806146 -> 0.0784699715 best=0.0765957447 evt_0120 g3 
+   950s N= 20 elite T0=0.150       cpu=  6.9 from=0.0922050 -> 0.0922049934 best=0.0918680322 evt_0121 g9 
+   986s N= 25 algebraic+soft+min   cpu= 34.2 from=0.0772414 -> 0.0772413793 best=0.0765957447 evt_0125 g3 
+  1014s N= 20 algebraic            cpu= 27.9 from=0.1450496 -> 0.0920631732 best=0.0918680322 evt_0127 g1 
+  1026s N= 16 algebraic            cpu= 11.9 from=0.1618383 -> 0.1114130435 best=0.1097369549 evt_0129 g1 
+  1105s N= 40 random+soft+min      cpu= 78.7 from=0.0530804 -> 0.0530804003 best=0.0529799525 evt_0133 g3 
+  1186s N= 64 elite T0=0.0         cpu= 79.9 from=0.0362507 -> 0.0360811013 best=0.0360811013 evt_0134 g1 
+  1202s N= 25 algebraic+soft+min   cpu= 15.6 from=0.0774039 -> 0.0774038724 best=0.0765957447 evt_0138 g3 
+  1224s N= 32 elite+soft 0.015+min cpu= 21.9 from=0.0640444 -> 0.0640444108 best=0.0628262836 evt_0141 g4 
+  1252s N= 20 elite T0=0.032       cpu= 27.8 from=0.0926685 -> 0.0924159967 best=0.0918680322 evt_0142 g7 
+  1307s N= 50 elite T0=0.03        cpu= 54.9 from=0.0441668 -> 0.0441668105 best=0.0441668105 evt_0143 g3 
+  1312s N= 25 algebraic+soft       cpu=  4.8 from=0.0815747 -> 0.0788810022 best=0.0765957447 evt_0146 g2 
+  1322s N= 25 elite+soft 0.05+min  cpu= 10.2 from=0.0779221 -> 0.0772406509 best=0.0765957447 evt_0149 g6 
+  1348s N= 25 elite T0=0.085       cpu= 25.9 from=0.0765957 -> 0.0765957447 best=0.0765957447 evt_0150 g2 
+  1359s N= 32 algebraic+soft       cpu= 10.6 from=0.0664952 -> 0.0650422740 best=0.0628262836 evt_0153 g2 
+  1365s N= 16 algebraic            cpu=  6.0 from=0.1749907 -> 0.1114690077 best=0.1097369549 evt_0155 g1 
+  1376s N= 32 elite+soft 0.03      cpu= 10.8 from=0.0660812 -> 0.0650458977 best=0.0628262836 evt_0157 g2 
+  1390s N= 20 random               cpu= 13.9 from=0.2221094 -> 0.0930029901 best=0.0918680322 evt_0159 g1 
+  1443s N= 32 algebraic            cpu= 49.2 from=0.1000738 -> 0.0643301948 best=0.0628262836 evt_0161 g1 
+  1449s N= 25 algebraic+soft       cpu=  5.1 from=0.0812612 -> 0.0790336071 best=0.0765957447 evt_0164 g2 
+  1610s N= 64 elite T0=0.003       cpu=159.4 from=0.0360811 -> 0.0360811013 best=0.0360811013 evt_0165 g2 

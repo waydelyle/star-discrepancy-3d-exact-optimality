@@ -1,0 +1,5 @@
+N=10 D=4/25 strict=0 sym=1 nodes=642692 prunes=442422 skips=1853 covered=13168189440000/13168189440000 retries=0 pivots=2332517 cpu=2.3148
+N=11 D=1/100 strict=1 sym=0 nodes=2 prunes=1 skips=0 covered=1593350922240000/1593350922240000 retries=0 pivots=12 cpu=0.0000
+N=12 D=1/100 strict=1 sym=0 nodes=2 prunes=1 skips=0 covered=229442532802560000/229442532802560000 retries=0 pivots=13 cpu=0.0001
+N=13 D=1/100 strict=1 sym=0 nodes=2 prunes=1 skips=0 covered=38775788043632640000/38775788043632640000 retries=0 pivots=14 cpu=0.0000
+N=14 D=1/100 strict=1 sym=0 nodes=2 prunes=1 skips=0 covered=7600054456551997440000/7600054456551997440000 retries=0 pivots=15 cpu=0.0001

@@ -1,0 +1,10 @@
+control empty rejected: empty
+control raised bound rejected: product
+control zero weight rejected: weight
+control negative weight rejected: weight
+control dropped term rejected: product
+control wrong count rejected: count
+control kind flipped rejected: product
+control repeated label rejected: order
+control reversed axis rejected: count
+control only open terms rejected: no closed term

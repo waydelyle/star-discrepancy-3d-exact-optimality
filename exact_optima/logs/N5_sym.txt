@@ -1,0 +1,1 @@
+ACCEPT N=5 T=2618165507/10000000000 strict=1 sym=1 nodes=233 dual=111 cuts=13 equal=0 crossings=1 covered=14400 maxweight=3 bytes=1613 sha256=c5feb58ef338b6f0a4a32aa22473eab7b10334347ff23e749de26e36e9c26b0a

@@ -1,0 +1,2 @@
+N=4 D=759598669/2500000000 strict=1 sym=1 nodes=46 prunes=16 skips=7 covered=576/576 retries=0 pivots=111 cpu=0.0001
+elapsed 0.01

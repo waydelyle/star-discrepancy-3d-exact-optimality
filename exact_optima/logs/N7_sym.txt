@@ -1,0 +1,1 @@
+ACCEPT N=7 T=417916959/2000000000 strict=1 sym=1 nodes=537 dual=322 cuts=10 equal=0 crossings=1 covered=25401600 maxweight=8 bytes=6300 sha256=ad80444040808741d4d49c847258cf85147b0af659f8a849208cb5ce78850e09

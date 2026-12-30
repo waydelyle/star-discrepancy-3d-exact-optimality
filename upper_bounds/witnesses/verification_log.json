@@ -1,0 +1,621 @@
+{
+ "verifier": "verifier/verify_discrepancy.py",
+ "verifier_sha256": "61bb15f68e2cb4198527cd9481459452754eaa1dbc4a8b737e630b6d1d160dea",
+ "command": "verify_discrepancy.py <file> N 3 [<baseline> --strict] (N = 8 non-strict; N = 64 no baseline cap)",
+ "results": {
+  "8": {
+   "file": "witnesses/N008.json",
+   "event_id": "evt_0017",
+   "file_sha256": "7ef60701c64077ab6b99c4458fe5de198ba53fa1fd78e826cc29aeadfe8c4c70",
+   "exit_code": 0,
+   "baseline": "0.1875",
+   "baseline_source": "Clement et al. (CDKP, arXiv:2311.17463, Table 5)",
+   "reduction_percent": 0.0,
+   "fixed_order_lower": "3/16",
+   "gap_to_fixed_order_lower": "0.000e+00",
+   "verifier_output": {
+    "N": 8,
+    "d": 3,
+    "denominator": 4122103050000,
+    "grid_corners": 1000,
+    "exact_D": "3/16",
+    "decimal_D": "0.187500000000000",
+    "open_max": {
+     "corner": [
+      "54687500/82442061",
+      "3893/5000",
+      "21177/25000"
+     ],
+     "population_open": 2,
+     "gap": "3/16"
+    },
+    "closed_max": {
+     "corner": [
+      "54687500/82442061",
+      "3893/5000",
+      "21177/25000"
+     ],
+     "population_closed": 5,
+     "gap": "3/16"
+    },
+    "multiplicities": [
+     5,
+     5
+    ],
+    "cap": "3/16",
+    "strict": false,
+    "accepted": true
+   }
+  },
+  "9": {
+   "file": "witnesses/N009.json",
+   "event_id": "evt_0186",
+   "file_sha256": "03fa5f9b2bc6a82074743a3e40b09c00649c6fee166c220322bb0b0a6111f9bd",
+   "exit_code": 0,
+   "baseline": "0.1758",
+   "baseline_source": "OpenEvolve repository README (commit 2d584ac)",
+   "reduction_percent": 1.6840124159047178,
+   "fixed_order_lower": "14/81",
+   "gap_to_fixed_order_lower": "0.000e+00",
+   "verifier_output": {
+    "N": 9,
+    "d": 3,
+    "denominator": 11613225150000,
+    "grid_corners": 1331,
+    "exact_D": "14/81",
+    "decimal_D": "0.172839506172839",
+    "open_max": {
+     "corner": [
+      "160000000/232264503",
+      "333/500",
+      "8611/10000"
+     ],
+     "population_open": 2,
+     "gap": "14/81"
+    },
+    "closed_max": {
+     "corner": [
+      "160000000/232264503",
+      "333/400",
+      "8611/10000"
+     ],
+     "population_closed": 6,
+     "gap": "14/81"
+    },
+    "multiplicities": [
+     3,
+     3
+    ],
+    "cap": "879/5000",
+    "strict": true,
+    "accepted": true
+   }
+  },
+  "10": {
+   "file": "witnesses/N010.json",
+   "event_id": "evt_0010",
+   "file_sha256": "f45194d896c2dcc4e409d23a2ea877bc39b1e0ec6eee9eba3d4055e570d498fc",
+   "exit_code": 0,
+   "baseline": "0.1637",
+   "baseline_source": "OpenEvolve repository README (commit 2d584ac)",
+   "reduction_percent": 2.2602321319486864,
+   "fixed_order_lower": "4/25",
+   "gap_to_fixed_order_lower": "0.000e+00",
+   "verifier_output": {
+    "N": 10,
+    "d": 3,
+    "denominator": 7885163000,
+    "grid_corners": 1728,
+    "exact_D": "4/25",
+    "decimal_D": "0.160000000000000",
+    "open_max": {
+     "corner": [
+      "440000/716833",
+      "7839/11000",
+      "823/1000"
+     ],
+     "population_open": 2,
+     "gap": "4/25"
+    },
+    "closed_max": {
+     "corner": [
+      "440000/716833",
+      "871/1000",
+      "2469/5500"
+     ],
+     "population_closed": 4,
+     "gap": "4/25"
+    },
+    "multiplicities": [
+     4,
+     4
+    ],
+    "cap": "1637/10000",
+    "strict": true,
+    "accepted": true
+   }
+  },
+  "11": {
+   "file": "witnesses/N011.txt",
+   "event_id": "evt_0187",
+   "file_sha256": "43b66177ea3fae58498bf71062f8a3dd4a43e3c227876053df701cafc2250832",
+   "exit_code": 0,
+   "baseline": "0.1529",
+   "baseline_source": "OpenEvolve repository README (commit 2d584ac)",
+   "reduction_percent": 4.653725698864998,
+   "fixed_order_lower": "7289222670319263710865553099/50000000000000000000000000000",
+   "gap_to_fixed_order_lower": "5.014e-14",
+   "verifier_output": {
+    "N": 11,
+    "d": 3,
+    "denominator": 10000000000000,
+    "grid_corners": 2197,
+    "exact_D": "100226811716924349681063206328203704773/687500000000000000000000000000000000000",
+    "decimal_D": "0.145784453406435",
+    "open_max": {
+     "corner": [
+      "2106475939613/2500000000000",
+      "2106475939613/2500000000000",
+      "2113961143109/2500000000000"
+     ],
+     "population_open": 5,
+     "gap": "25056702929214484153071227444690770031/171875000000000000000000000000000000000"
+    },
+    "closed_max": {
+     "corner": [
+      "2106475939613/2500000000000",
+      "2106475939613/2500000000000",
+      "6909969446153/10000000000000"
+     ],
+     "population_closed": 7,
+     "gap": "100226811716924349681063206328203704773/687500000000000000000000000000000000000"
+    },
+    "multiplicities": [
+     1,
+     1
+    ],
+    "cap": "1529/10000",
+    "strict": true,
+    "accepted": true
+   }
+  },
+  "12": {
+   "file": "witnesses/N012.txt",
+   "event_id": "evt_0188",
+   "file_sha256": "92b361009a99f18d2bd2dd4ddd9894f2eb2c55ac74e9d8ae4aa28feafa843ba0",
+   "exit_code": 0,
+   "baseline": "0.1440",
+   "baseline_source": "OpenEvolve repository README (commit 2d584ac)",
+   "reduction_percent": 4.191192735613943,
+   "fixed_order_lower": "137964682460683074313621446939/1000000000000000000000000000000",
+   "gap_to_fixed_order_lower": "3.285e-14",
+   "verifier_output": {
+    "N": 12,
+    "d": 3,
+    "denominator": 10000000000000,
+    "grid_corners": 2744,
+    "exact_D": "82778809476429553086100426835472862103/600000000000000000000000000000000000000",
+    "decimal_D": "0.137964682460716",
+    "open_max": {
+     "corner": [
+      "368201965009/625000000000",
+      "4188027460079/5000000000000",
+      "7862245334863/10000000000000"
+     ],
+     "population_open": 3,
+     "gap": "4311396326896251976902675970032712593/31250000000000000000000000000000000000"
+    },
+    "closed_max": {
+     "corner": [
+      "1409591157037/2000000000000",
+      "7001360336813/10000000000000",
+      "9025557623979/10000000000000"
+     ],
+     "population_closed": 7,
+     "gap": "82778809476429553086100426835472862103/600000000000000000000000000000000000000"
+    },
+    "multiplicities": [
+     1,
+     1
+    ],
+    "cap": "18/125",
+    "strict": true,
+    "accepted": true
+   }
+  },
+  "13": {
+   "file": "witnesses/N013.txt",
+   "event_id": "evt_0189",
+   "file_sha256": "b94f9c6578ad2c7c1f673cef8cda06c78cf45b4e440b31ca4000797c47c1f7b2",
+   "exit_code": 0,
+   "baseline": "0.1335",
+   "baseline_source": "OpenEvolve repository README (commit 2d584ac)",
+   "reduction_percent": 3.0107024984091475,
+   "fixed_order_lower": "129480712164598353774042321219/1000000000000000000000000000000",
+   "gap_to_fixed_order_lower": "2.543e-14",
+   "verifier_output": {
+    "N": 13,
+    "d": 3,
+    "denominator": 10000000000000,
+    "grid_corners": 3375,
+    "exact_D": "420812314535027311189422012519715913367/3250000000000000000000000000000000000000",
+    "decimal_D": "0.129480712164624",
+    "open_max": {
+     "corner": [
+      "8503179578809/10000000000000",
+      "8019624861883/10000000000000",
+      "866694749927/1000000000000"
+     ],
+     "population_open": 6,
+     "gap": "168324925813994227720082863755800407697/1300000000000000000000000000000000000000"
+    },
+    "closed_max": {
+     "corner": [
+      "8503179578809/10000000000000",
+      "4531702622997/5000000000000",
+      "3651507210017/5000000000000"
+     ],
+     "population_closed": 9,
+     "gap": "420812314535027311189422012519715913367/3250000000000000000000000000000000000000"
+    },
+    "multiplicities": [
+     1,
+     1
+    ],
+    "cap": "267/2000",
+    "strict": true,
+    "accepted": true
+   }
+  },
+  "16": {
+   "file": "witnesses/N016.txt",
+   "event_id": "evt_0190",
+   "file_sha256": "25571f337a73f8b26d0e3c6f5f65b16f33d0f49566ec3a64060eeb7ffddea322",
+   "exit_code": 0,
+   "baseline": "0.1207",
+   "baseline_source": "OpenEvolve repository README (commit 2d584ac)",
+   "reduction_percent": 9.082887382963808,
+   "fixed_order_lower": "109736954928720397789018214113/1000000000000000000000000000000",
+   "gap_to_fixed_order_lower": "4.229e-14",
+   "verifier_output": {
+    "N": 16,
+    "d": 3,
+    "denominator": 10000000000000,
+    "grid_corners": 5832,
+    "exact_D": "137171193660953355450101713798988999/1250000000000000000000000000000000000",
+    "decimal_D": "0.109736954928763",
+    "open_max": {
+     "corner": [
+      "6959171537861/10000000000000",
+      "786353593889/1000000000000",
+      "1"
+     ],
+     "population_open": 7,
+     "gap": "1097369549287036381731429/10000000000000000000000000"
+    },
+    "closed_max": {
+     "corner": [
+      "1190429722231/1250000000000",
+      "786353593889/1000000000000",
+      "771503917039/1000000000000"
+     ],
+     "population_closed": 11,
+     "gap": "137171193660953355450101713798988999/1250000000000000000000000000000000000"
+    },
+    "multiplicities": [
+     1,
+     1
+    ],
+    "cap": "1207/10000",
+    "strict": true,
+    "accepted": true
+   }
+  },
+  "20": {
+   "file": "witnesses/N020.txt",
+   "event_id": "evt_0309",
+   "file_sha256": "0c254b562ee5855dce40bd44352bd28e7fcadde8726caad2aed45c0424fa954a",
+   "exit_code": 0,
+   "baseline": "0.1202",
+   "baseline_source": "Kronecker 2026 Table 1 / CDP 2022 Table 11 (arXiv:2604.00786; arXiv:2101.07881)",
+   "reduction_percent": 23.570688720363595,
+   "fixed_order_lower": "91868032158026824977672909747/1000000000000000000000000000000",
+   "gap_to_fixed_order_lower": "9.613e-14",
+   "verifier_output": {
+    "N": 20,
+    "d": 3,
+    "denominator": 10000000000000,
+    "grid_corners": 10648,
+    "exact_D": "367472128632491829383374443233904687/4000000000000000000000000000000000000",
+    "decimal_D": "0.091868032158123",
+    "open_max": {
+     "corner": [
+      "6249463306617/10000000000000",
+      "910372100119/1000000000000",
+      "4322718351249/5000000000000"
+     ],
+     "population_open": 8,
+     "gap": "4593401607901130255555004341977141327/50000000000000000000000000000000000000"
+    },
+    "closed_max": {
+     "corner": [
+      "1545332556757/2000000000000",
+      "1671044439617/2000000000000",
+      "941993424077/1000000000000"
+     ],
+     "population_closed": 14,
+     "gap": "367472128632491829383374443233904687/4000000000000000000000000000000000000"
+    },
+    "multiplicities": [
+     1,
+     1
+    ],
+    "cap": "601/5000",
+    "strict": true,
+    "accepted": true
+   }
+  },
+  "25": {
+   "file": "witnesses/N025.json",
+   "event_id": "evt_0011",
+   "file_sha256": "6bb4f79319592685a3ce5e8e8829d9286937576ff1f560f77367939135552776",
+   "exit_code": 0,
+   "baseline": "0.08335",
+   "baseline_source": "PNAS 2025 Table 2 (doi:10.1073/pnas.2424464122)",
+   "reduction_percent": 8.103485685841555,
+   "fixed_order_lower": "18/235",
+   "gap_to_fixed_order_lower": "0.000e+00",
+   "verifier_output": {
+    "N": 25,
+    "d": 3,
+    "denominator": 195345895770900000,
+    "grid_corners": 19683,
+    "exact_D": "18/235",
+    "decimal_D": "0.076595744680851",
+    "open_max": {
+     "corner": [
+      "41040000000/72350331767",
+      "82891/100000",
+      "18571/20000"
+     ],
+     "population_open": 9,
+     "gap": "18/235"
+    },
+    "closed_max": {
+     "corner": [
+      "41040000000/72350331767",
+      "82891/135000",
+      "18571/20000"
+     ],
+     "population_closed": 10,
+     "gap": "18/235"
+    },
+    "multiplicities": [
+     2,
+     2
+    ],
+    "cap": "1667/20000",
+    "strict": true,
+    "accepted": true
+   }
+  },
+  "32": {
+   "file": "witnesses/N032.txt",
+   "event_id": "evt_0310",
+   "file_sha256": "417180e841dd4238a0aefee6a8fe9597e8054a7ab770e7b0292bbfb8284a9b50",
+   "exit_code": 0,
+   "baseline": "0.07085",
+   "baseline_source": "PNAS 2025 Table 2 (doi:10.1073/pnas.2424464122)",
+   "reduction_percent": 11.324934863050807,
+   "fixed_order_lower": "62826283649464497922205532787/1000000000000000000000000000000",
+   "gap_to_fixed_order_lower": "6.401e-14",
+   "verifier_output": {
+    "N": 32,
+    "d": 3,
+    "denominator": 10000000000000,
+    "grid_corners": 39304,
+    "exact_D": "628262836495285033520433394039179409/10000000000000000000000000000000000000",
+    "decimal_D": "0.062826283649528",
+    "open_max": {
+     "corner": [
+      "238263947443/400000000000",
+      "8810420462999/10000000000000",
+      "1936810247437/2500000000000"
+     ],
+     "population_open": 11,
+     "gap": "628262836495285033520433394039179409/10000000000000000000000000000000000000"
+    },
+    "closed_max": {
+     "corner": [
+      "9180291930177/10000000000000",
+      "2307545434511/2500000000000",
+      "294880789313/400000000000"
+     ],
+     "population_closed": 22,
+     "gap": "628262836495261658989210795567983089/10000000000000000000000000000000000000"
+    },
+    "multiplicities": [
+     1,
+     1
+    ],
+    "cap": "1417/20000",
+    "strict": true,
+    "accepted": true
+   }
+  },
+  "40": {
+   "file": "witnesses/N040.txt",
+   "event_id": "evt_0311",
+   "file_sha256": "e24da58cbbfb1b7b00374426f7f243e255ca279b51fea8678acd7dcc74c2ae26",
+   "exit_code": 0,
+   "baseline": "0.05988",
+   "baseline_source": "PNAS 2025 Table 2 (doi:10.1073/pnas.2424464122)",
+   "reduction_percent": 11.954701201229584,
+   "fixed_order_lower": "65901906150835279607858727/1250000000000000000000000000",
+   "gap_to_fixed_order_lower": "3.550e-14",
+   "verifier_output": {
+    "N": 40,
+    "d": 3,
+    "denominator": 10000000000000,
+    "grid_corners": 74088,
+    "exact_D": "329509530754398278075750785450905749/6250000000000000000000000000000000000",
+    "decimal_D": "0.052721524920704",
+    "open_max": {
+     "corner": [
+      "7042958958351/10000000000000",
+      "4798864744451/10000000000000",
+      "7477364749463/10000000000000"
+     ],
+     "population_open": 8,
+     "gap": "52721524920696964756553588610717268363/1000000000000000000000000000000000000000"
+    },
+    "closed_max": {
+     "corner": [
+      "8710603397001/10000000000000",
+      "1727957411171/2500000000000",
+      "216870694481/250000000000"
+     ],
+     "population_closed": 23,
+     "gap": "329509530754398278075750785450905749/6250000000000000000000000000000000000"
+    },
+    "multiplicities": [
+     1,
+     1
+    ],
+    "cap": "1497/25000",
+    "strict": true,
+    "accepted": true
+   }
+  },
+  "50": {
+   "file": "witnesses/N050.txt",
+   "event_id": "evt_0312",
+   "file_sha256": "bca9a7ae393f5dc9468d4d08c2673746c5d1ec9be9bd1b3cae64db1c9e674b56",
+   "exit_code": 0,
+   "baseline": "0.04979",
+   "baseline_source": "PNAS 2025 Table 2 (doi:10.1073/pnas.2424464122)",
+   "reduction_percent": 11.312112486359702,
+   "fixed_order_lower": "22078849596494570569189646701/500000000000000000000000000000",
+   "gap_to_fixed_order_lower": "5.236e-14",
+   "verifier_output": {
+    "N": 50,
+    "d": 3,
+    "denominator": 10000000000000,
+    "grid_corners": 140608,
+    "exact_D": "1103942479826037607083440534212754501/25000000000000000000000000000000000000",
+    "decimal_D": "0.044157699193042",
+    "open_max": {
+     "corner": [
+      "3288314436151/5000000000000",
+      "5954988712333/10000000000000",
+      "439382966447/500000000000"
+     ],
+     "population_open": 15,
+     "gap": "1103942479826037607083440534212754501/25000000000000000000000000000000000000"
+    },
+    "closed_max": {
+     "corner": [
+      "2006201866553/2500000000000",
+      "5954988712333/10000000000000",
+      "1140049812417/1250000000000"
+     ],
+     "population_closed": 24,
+     "gap": "1379928099781277831295991728370683867/31250000000000000000000000000000000000"
+    },
+    "multiplicities": [
+     1,
+     1
+    ],
+    "cap": "4979/100000",
+    "strict": true,
+    "accepted": true
+   }
+  },
+  "64": {
+   "file": "witnesses/N064.txt",
+   "event_id": "evt_0195",
+   "file_sha256": "46f5120041d49d505969465c5f744667dea4b4bfbaeb7985ba9f050350c31f86",
+   "exit_code": 0,
+   "baseline": null,
+   "baseline_source": "No published 3D benchmark table value located",
+   "reduction_percent": null,
+   "fixed_order_lower": "36077186988151495225319464607/1000000000000000000000000000000",
+   "gap_to_fixed_order_lower": "5.362e-14",
+   "verifier_output": {
+    "N": 64,
+    "d": 3,
+    "denominator": 10000000000000,
+    "grid_corners": 287496,
+    "exact_D": "4509648373525639956348871099561678609/125000000000000000000000000000000000000",
+    "decimal_D": "0.036077186988205",
+    "open_max": {
+     "corner": [
+      "1669150736391/2500000000000",
+      "4000383465569/5000000000000",
+      "9743021678471/10000000000000"
+     ],
+     "population_open": 31,
+     "gap": "4509648373525639956348871099561678609/125000000000000000000000000000000000000"
+    },
+    "closed_max": {
+     "corner": [
+      "8140811719113/10000000000000",
+      "8642438665157/10000000000000",
+      "7926390351573/10000000000000"
+     ],
+     "population_closed": 38,
+     "gap": "36077186988195586452189945838416699407/1000000000000000000000000000000000000000"
+    },
+    "multiplicities": [
+     1,
+     1
+    ],
+    "accepted": true
+   }
+  },
+  "100": {
+   "file": "witnesses/N100.txt",
+   "event_id": "evt_0313",
+   "file_sha256": "800a1f67a77b770896148d0cfbfd526c4687e256434dbf6b093b97412e4727fb",
+   "exit_code": 0,
+   "baseline": "0.03740",
+   "baseline_source": "Table 4 of arXiv:2511.10496 / Kronecker 2026 Table 1",
+   "reduction_percent": 32.29575731955189,
+   "fixed_order_lower": "3165173345299767694483911801/125000000000000000000000000000",
+   "gap_to_fixed_order_lower": "8.945e-14",
+   "verifier_output": {
+    "N": 100,
+    "d": 3,
+    "denominator": 10000000000000,
+    "grid_corners": 1061208,
+    "exact_D": "63303466906218985869582442368157209/2500000000000000000000000000000000000",
+    "decimal_D": "0.025321386762488",
+    "open_max": {
+     "corner": [
+      "235330291819/250000000000",
+      "4788063799473/5000000000000",
+      "1786781632507/2000000000000"
+     ],
+     "population_open": 78,
+     "gap": "63303466906218985869582442368157209/2500000000000000000000000000000000000"
+    },
+    "closed_max": {
+     "corner": [
+      "33821331291/50000000000",
+      "1178911370581/1250000000000",
+      "5873095550371/10000000000000"
+     ],
+     "population_closed": 40,
+     "gap": "15825866726537583376927588148273659/625000000000000000000000000000000000"
+    },
+    "multiplicities": [
+     1,
+     1
+    ],
+    "cap": "187/5000",
+    "strict": true,
+    "accepted": true
+   }
+  }
+ }
+}

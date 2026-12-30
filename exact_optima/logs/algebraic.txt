@@ -1,0 +1,23 @@
+N 1 minimal polynomial D**3 + D - 1 interval 3411639019/5000000000 6823278039/10000000000
+strict interior grid passed 1 8 closed/open identities 1 3
+N 2 minimal polynomial 2*D**3 + 2*D - 1 interval 423853799/1000000000 4238537991/10000000000
+strict interior grid passed 2 27 closed/open identities 1 6
+N 3 minimal polynomial 81*D**4 + 108*D**3 - 27*D**2 + 147*D - 53 interval 3445353369/10000000000 344535337/1000000000
+strict interior grid passed 3 64 closed/open identities 2 8
+N 4 minimal polynomial 128*D**4 + 160*D**3 - 56*D**2 + 206*D - 63 interval 759598669/2500000000 3038394677/10000000000
+strict interior grid passed 4 125 closed/open identities 2 12
+N 5 minimal polynomial 15625*D**6 + 28125*D**5 + 5000*D**4 + 51625*D**3 - 43350*D**2 + 20430*D - 3367 interval 2618165507/10000000000 654541377/2500000000
+strict interior grid passed 5 216 closed/open identities 2 15
+N 6 minimal polynomial 68024448*D**12 + 238085568*D**11 + 379803168*D**10 + 365001552*D**9 + 167226768*D**8 + 458535168*D**7 - 748898784*D**6 + 995767344*D**5 - 766167336*D**4 + 377857116*D**3 - 114894666*D**2 + 19782135*D - 1476209 interval 1162880711/5000000000 2325761423/10000000000
+strict interior grid passed 6 343 closed/open identities 3 18
+N 7 minimal polynomial 13841287201*D**12 + 57342475547*D**11 + 108470495616*D**10 + 123885573490*D**9 + 81306753304*D**8 + 124933120186*D**7 - 146477828609*D**6 + 220724028441*D**5 - 169231728652*D**4 + 85659347844*D**3 - 26427027312*D**2 + 4618881792*D - 348478848 interval 417916959/2000000000 522396199/2500000000
+strict interior grid passed 7 512 closed/open identities 4 21
+N 11 minimal polynomial 2662*D**3 - 1089*D**2 + 2112*D - 293 interval 728922267/5000000000 291568907/2000000000
+strict interior grid passed 11 1728 closed/open identities 5 30
+rational copy 11 root floor times 10^45 145784453406385274217311061980622859444457623
+N 12 minimal polynomial 576*D**3 - 216*D**2 + 374*D - 49 interval 172455853/1250000000 55185873/400000000
+strict interior grid passed 12 2197 closed/open identities 5 32
+rational copy 12 root floor times 10^45 137964682460683074313621446939858176852833269
+N 13 minimal polynomial 4394*D**3 - 1521*D**2 + 3367*D - 420 interval 1294807121/10000000000 647403561/5000000000
+strict interior grid passed 13 2744 closed/open identities 3 37
+rational copy 13 root floor times 10^45 129480712164598353774042321219129825673493006

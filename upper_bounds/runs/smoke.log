@@ -1,0 +1,4 @@
+    14s N= 13 elite T0=0.020   cpu=  9.9 from=0.1294807 -> 0.1294807122 best=0.1294807122 evt_0019 g1 
+    15s N= 16 soft             cpu=  0.8 from=0.1145813 -> 0.1139705882 best=0.1100226492 evt_0021 g2 
+    24s N= 20 algebraic        cpu=  7.0 from=0.1458574 -> 0.0919756984 best=0.0918680322 evt_0023 g1 
+    41s N= 16 algebraic        cpu= 11.9 from=0.1646598 -> 0.1097369549 best=0.1100226492 evt_0025 g1 *** NEW BEST
