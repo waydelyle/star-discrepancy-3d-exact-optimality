@@ -1,0 +1,244 @@
+{
+  "inputs": [
+    {
+      "path": "upper_bounds/archive/stage1/population.json",
+      "sha256": "fbba7c83cb5d305e9a25c293b00e9e4c55622094d9ffcc16d91184d9008b14d6",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/archive/stage1/witnesses/N009.json",
+      "sha256": "db1583440b4c8772981ab069ce3f2c5e85d8826ec5ceaca8120742133cb75063",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/archive/stage1/witnesses/N010.json",
+      "sha256": "f45194d896c2dcc4e409d23a2ea877bc39b1e0ec6eee9eba3d4055e570d498fc",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/archive/stage1/witnesses/N012.txt",
+      "sha256": "08ec70568d1a84b9647f9b165d8594d6ff498f51476d480984fdcbb25e0c53cf",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/archive/stage1/witnesses/N016.txt",
+      "sha256": "3d58ef92da7311e8f003c3310f946268a8b18be78781df4c82c2b2aa4f29d251",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/archive/stage1/witnesses/N020.txt",
+      "sha256": "09d60c238dea7c0004d315022d0cbd0ccddc16471063730c5ab0c288c0f6f891",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/archive/stage1/witnesses/N025.json",
+      "sha256": "ad729aa7e543e845eb375abceddcc0a0ebf673a4bb2cb96f707cafc277f0ba4a",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/archive/stage1/witnesses/N032.txt",
+      "sha256": "92c451f34775cc0d1a595c8ad8080a99995e72a0720c9f682a94f52548c17364",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/archive/stage1/witnesses/N040.txt",
+      "sha256": "ab62a779aa9e8b6dddc49ff8be0aab85b53c59315735074621c6fc8c8e9d72a5",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/archive/stage1/witnesses/N050.txt",
+      "sha256": "68ac10fb7174430e4dd64d874bd1d6b3a6dcebe62b7be6ebf6f39c12e4f6cf34",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/archive/stage1/witnesses/N064.txt",
+      "sha256": "82da2b0548bdd2b05e84ea7e357e1c147cf46396665d5b2ea6a5b61609ef9999",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/archive/stage1/witnesses/N100.txt",
+      "sha256": "6cea2042f31b49391288b60787ff486232c426f3e70fa720f2e256dbf9b35331",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/archive/stage2_a/followup32.txt",
+      "sha256": "3da338d4faecfbe0eeba49536db19ec6ff2eacccd805d80666719739d310ca89",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/archive/stage2_a/probe64.txt",
+      "sha256": "07113c4a4c2afba9644cf9d5bb3eefeab1fde6381c91b3ac562baf7b16ed5ac9",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/archive/stage2_a/quick100.txt",
+      "sha256": "a5766a50d131cd8e98a59898354b3030d926cf1cb4dd88b4e3459884954d5580",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/archive/stage2_b/n11_best.txt",
+      "sha256": "2b7f6f08a7d6bc4d0b90d7b0b34b7796aae1bbcf7160c90ce0f2e140dc544d87",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/archive/stage2_b/n12_best.txt",
+      "sha256": "7f77760eb7dff9a31183193566e57b131d960f13887e7abeab088793047c5576",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/earlier_seed/13.txt",
+      "sha256": "e08e2584d05e0ce681e0df6b5592c6f183b29eba17db8df6933da78649e42d03",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/earlier_seed/8.txt",
+      "sha256": "3743bbe05b1d083f7170fa69c811336acd4b1e14e13c3cb011a6c15d2cba9d69",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/earlier_seed/9.txt",
+      "sha256": "b70f76dda6e6fdd57f757e9efa4efcd3aa0bd0014157b9e7f84cb17f8032b111",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/runs/archive/stage1/population.json",
+      "sha256": "fbba7c83cb5d305e9a25c293b00e9e4c55622094d9ffcc16d91184d9008b14d6",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/runs/archive/stage1/witnesses/N009.json",
+      "sha256": "db1583440b4c8772981ab069ce3f2c5e85d8826ec5ceaca8120742133cb75063",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/runs/archive/stage1/witnesses/N010.json",
+      "sha256": "f45194d896c2dcc4e409d23a2ea877bc39b1e0ec6eee9eba3d4055e570d498fc",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/runs/archive/stage1/witnesses/N012.txt",
+      "sha256": "08ec70568d1a84b9647f9b165d8594d6ff498f51476d480984fdcbb25e0c53cf",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/runs/archive/stage1/witnesses/N016.txt",
+      "sha256": "3d58ef92da7311e8f003c3310f946268a8b18be78781df4c82c2b2aa4f29d251",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/runs/archive/stage1/witnesses/N020.txt",
+      "sha256": "09d60c238dea7c0004d315022d0cbd0ccddc16471063730c5ab0c288c0f6f891",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/runs/archive/stage1/witnesses/N025.json",
+      "sha256": "ad729aa7e543e845eb375abceddcc0a0ebf673a4bb2cb96f707cafc277f0ba4a",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/runs/archive/stage1/witnesses/N032.txt",
+      "sha256": "92c451f34775cc0d1a595c8ad8080a99995e72a0720c9f682a94f52548c17364",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/runs/archive/stage1/witnesses/N040.txt",
+      "sha256": "ab62a779aa9e8b6dddc49ff8be0aab85b53c59315735074621c6fc8c8e9d72a5",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/runs/archive/stage1/witnesses/N050.txt",
+      "sha256": "68ac10fb7174430e4dd64d874bd1d6b3a6dcebe62b7be6ebf6f39c12e4f6cf34",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/runs/archive/stage1/witnesses/N064.txt",
+      "sha256": "82da2b0548bdd2b05e84ea7e357e1c147cf46396665d5b2ea6a5b61609ef9999",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/runs/archive/stage1/witnesses/N100.txt",
+      "sha256": "6cea2042f31b49391288b60787ff486232c426f3e70fa720f2e256dbf9b35331",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/runs/archive/stage2_a/followup32.txt",
+      "sha256": "3da338d4faecfbe0eeba49536db19ec6ff2eacccd805d80666719739d310ca89",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/runs/archive/stage2_a/probe64.txt",
+      "sha256": "07113c4a4c2afba9644cf9d5bb3eefeab1fde6381c91b3ac562baf7b16ed5ac9",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/runs/archive/stage2_a/quick100.txt",
+      "sha256": "a5766a50d131cd8e98a59898354b3030d926cf1cb4dd88b4e3459884954d5580",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/runs/archive/stage2_b/n11_best.txt",
+      "sha256": "2b7f6f08a7d6bc4d0b90d7b0b34b7796aae1bbcf7160c90ce0f2e140dc544d87",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/runs/archive/stage2_b/n12_best.txt",
+      "sha256": "7f77760eb7dff9a31183193566e57b131d960f13887e7abeab088793047c5576",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/runs/earlier_seed/13.txt",
+      "sha256": "e08e2584d05e0ce681e0df6b5592c6f183b29eba17db8df6933da78649e42d03",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/runs/earlier_seed/8.txt",
+      "sha256": "3743bbe05b1d083f7170fa69c811336acd4b1e14e13c3cb011a6c15d2cba9d69",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    },
+    {
+      "path": "upper_bounds/runs/earlier_seed/9.txt",
+      "sha256": "b70f76dda6e6fdd57f757e9efa4efcd3aa0bd0014157b9e7f84cb17f8032b111",
+      "reason": "Historical intermediate search seed or stage artifact recorded in upper_bounds lineage logs; final certified optimal witnesses and fixed-order certificates are shipped in upper_bounds/witnesses/.",
+      "regeneration_command": "python3 upper_bounds/src/drive.py (stochastic search stage; final certified witnesses are independently verifiable via python3 verifier/verify_discrepancy.py and python3 upper_bounds/check_fixed_order.py)"
+    }
+  ]
+}
